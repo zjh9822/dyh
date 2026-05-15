@@ -1,0 +1,51 @@
+h1, h2, h3 { margin:0; padding:0; font-weight:normal; font-style:normal; }
+a { color:#5D5D9E; } 
+a:visited { color:#5D5D9E; } 
+a:active { color:#5C615E; } 
+a:hover { color:#B2B3B4; } 
+#menu_6058d15 a { text-decoration: none; }
+#menu_6058d15_pane { background-color: #2C2825; border: 1px solid #646464; padding-top: 10px; padding-bottom: 10px; box-shadow: 2px 2px 6px 0px rgba(8, 8, 8, 0.784314); }
+#menu_6058d15_hr { background-color: #646464; height: 1px; border: none; }
+#menu_6058d15_entry { padding-left: 10px; padding-right: 10px; padding-top: 3px; padding-bottom: 3px; }
+#menu_6058d15_entry:hover { background-color: #323232; color: #FFFFFF !important; }
+#menu_6058d15_entry:hover span { color:#FFFFFF !important; }
+		.menu_6058d15_mainMenuEntry { text-align: center; }
+		.menu_6058d15_mainMenuEntry:hover {	background-color:#FFFFFF; }
+		.menu_6058d15_mainMenuEntry:hover span {	color:#000000 !important; }
+		#menu_6058d15 .mobileEntry { display: none; } 
+		#menu_6058d15 .normalEntry { display: block; } 
+		@media only screen and (max-width:450px) { 
+			#menu_6058d15 .mobileEntry { display: block; } 
+			#menu_6058d15 .normalEntry { display: none; } 
+		}
+body { background-color:#737373; padding:0;  margin: 0; }
+.textstyle1 { text-align:center; }
+#container_5ca6f556 { vertical-align: top; position:relative; display: inline-block; width:89%; min-height:185px; max-width:1024px; background-color:#FFFFFF; background-image: url(rc_images/_____09.jpg); background-position:center center; background-size:cover;  }
+#container_5ca6f556_padding { margin: 10px; display: block;  }
+.textstyle2 { font-size:12pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF; text-shadow: 2px 2px 2px rgba(0, 0, 0, 0.784314);  }
+#container_53797471 { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:14px; background-color:#2C2825;  }
+#container_53797471_padding { margin: 10px; display: block;  }
+#menu_6058d15 { vertical-align: bottom; position:relative; display: inline-block; width:725px; height:34px; max-width:800px; text-align:left; background:none;  }
+.menuholder1 { position: relative; overflow: hidden; width: 100%; height: 100%; }
+.menustyle1 { position:absolute; width:100px; height:34px; left:10px;  }
+.menuentry_text1 { position:absolute; top:0px; bottom:0px; left:0px; right:0px; margin-top:auto; margin-bottom:auto; margin-left:auto; margin-right:auto; height:23px;  }
+.textstyle3 { font-size:13pt; font-family:Segoe, 'Segoe UI', 'Helvetica Neue', sans-serif; color:#FFFFFF; font-weight:bold;  white-space: nowrap; }
+.menuentry_text2 { position:absolute; top:0px; bottom:0px; left:0px; right:0px; margin-top:auto; margin-bottom:auto; margin-left:auto; margin-right:auto; height:21px;  }
+.textstyle4 { font-size:12pt; font-family:Segoe, 'Segoe UI', 'Helvetica Neue', sans-serif; color:#FFFFFF; font-weight:bold;  white-space: nowrap; }
+.menustyle2 { position:absolute; width:110px; height:34px; left:110px;  }
+.menustyle3 { position:absolute; width:110px; height:34px; left:220px;  }
+.menustyle4 { position:absolute; width:110px; height:34px; left:330px;  }
+.menustyle5 { position:absolute; width:110px; height:34px; left:440px;  }
+.menustyle6 { position:absolute; width:128px; height:34px; left:550px;  }
+.textstyle5 { font-size:15pt; font-family:Arial, Helvetica, sans-serif; color:#FFFFFF;  white-space: nowrap; }
+#container_5a940f7f { vertical-align: top; position:relative; display: inline-block; width:100%; min-height:70px; max-width:1024px; background-color:#FFFFFF;  }
+#container_5a940f7f_padding { margin: 10px; display: block;  }
+.textstyle6 { text-align:left; }
+.textstyle7 { font-size:12pt; font-family:Segoe, 'Segoe UI', 'Helvetica Neue', sans-serif; color:#000000; line-height: 1.5;  }
+#heading_15ebf00e { vertical-align: bottom; position:relative; display: inline-block; background:none; font-size:18pt; font-family:Arial, Helvetica, sans-serif; color:#000000; text-align:left;  }
+#video_78055da2 { box-sizing: border-box; vertical-align: bottom; position:relative; display: inline-block; width:50%; background-color:#D1D1D1; border: 1px solid #A0A0A0;  }
+.textstyle8 { font-size:10pt; font-family:Arial, Helvetica, sans-serif; color:#000000;  }
+@media only screen and (max-width: 450px)
+{
+		#menu_6058d15 { width:100px;  }
+}
